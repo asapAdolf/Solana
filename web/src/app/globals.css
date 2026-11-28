@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+@keyframes pulso-verde {
+  0% { box-shadow: 0 0 0 0 rgb(16 185 129 / 0.6); }
+  100% { box-shadow: 0 0 0 24px rgb(16 185 129 / 0); }
+}
+.pulso-verde {
+  animation: pulso-verde 1.2s ease-out 3;
+}

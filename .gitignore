@@ -1,0 +1,10 @@
+node_modules
+.keys
+.env
+.env.local
+*.log
+.DS_Store
+.vercel
+backend/data
+scraper/dist
+backend/dist
